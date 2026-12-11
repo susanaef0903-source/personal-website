@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- ============================================
        1. HERO / HEADER
@@ -33,7 +34,9 @@
         <li><a href="#background">Career Background</a></li>
         <li><a href="#projects">Recent Work</a></li>
         <li><a href="#learning">Learning</a></li>
+        <li><a href="#goals">Goals</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><button class="theme-toggle" type="button" aria-label="Switch dark or light mode" title="Dark / light mode">🌙</button></li>
       </ul>
     </nav>
 
@@ -41,6 +44,7 @@
       <div class="hero-text">
         <p class="hero-eyebrow">Finance · HR · Operations → Tech</p>
         <h1>Susana Fernandez Rivera</h1>
+        <p class="hero-typed" aria-label="HR, Payroll and Accounting, Data Analytics and AI"><span class="typed-text" aria-hidden="true">HR &amp; Payroll</span><span class="typed-cursor" aria-hidden="true">|</span></p>
         <p class="hero-headline">
           I bridge the gap between how businesses actually work and what
           technology can do — bringing 20+ years of finance, HR, and operations
@@ -63,6 +67,18 @@
   </header>
 
   <main>
+
+    <!-- ============================================
+         STATS STRIP (numbers count up when seen)
+         ============================================ -->
+    <section class="stats-strip" aria-label="Quick facts">
+      <div class="container stats-grid">
+        <div class="stat"><span class="stat-number" data-target="20" data-suffix="+">20+</span><span class="stat-label">years in finance, HR &amp; payroll</span></div>
+        <div class="stat"><span class="stat-number" data-target="7">7</span><span class="stat-label">professional certificates</span></div>
+        <div class="stat"><span class="stat-number" data-target="19">19</span><span class="stat-label">verified Credly badges</span></div>
+        <div class="stat"><span class="stat-number" data-target="40" data-suffix="+">40+</span><span class="stat-label">courses completed</span></div>
+      </div>
+    </section>
 
     <!-- ============================================
          2. ABOUT ME
@@ -333,6 +349,50 @@
               <li><strong>Google Advanced Data Analytics Professional Certificate</strong><br>Coursera</li>
               <li><strong>Google Cybersecurity Professional Certificate</strong><br>Coursera</li>
             </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         GOALS & ASPIRATIONS
+         ============================================ -->
+    <section class="section" id="goals">
+      <div class="container">
+        <h2>Goals &amp; Aspirations</h2>
+        <p class="section-intro">
+          Where I'm headed next. Every day, a better version.
+        </p>
+        <div class="card-grid goals-grid">
+          <div class="card goal-card">
+            <div class="card-icon">👥</div>
+            <h3>Lead in HR, Powered by Tech</h3>
+            <p>Grow into an HR and payroll leadership role where data and AI make work simpler and fairer for employees, in any industry.</p>
+          </div>
+          <div class="card goal-card">
+            <div class="card-icon">📊</div>
+            <h3>Turn Data into Decisions</h3>
+            <p>Use SQL, Python, Tableau, and Excel to help teams see what's really happening and act on it with confidence.</p>
+          </div>
+          <div class="card goal-card">
+            <div class="card-icon">📱</div>
+            <h3>Build My Own App</h3>
+            <p>Take an app idea I've been designing from sketch to launch, built around helping people stay on top of everyday life.</p>
+          </div>
+          <div class="card goal-card">
+            <div class="card-icon">🤖</div>
+            <h3>Create a Robotics Project</h3>
+            <p>Combine what I'm learning in networking, AI, and code into a hands-on robotics build.</p>
+          </div>
+          <div class="card goal-card">
+            <div class="card-icon">🛡️</div>
+            <h3>Keep Leveling Up</h3>
+            <p>Finish CompTIA Network+ and keep adding cloud, cybersecurity, and AI skills.</p>
+          </div>
+          <div class="card goal-card">
+            <div class="card-icon">🌟</div>
+            <h3>Make an Impact</h3>
+            <p>Lead and help people through change, the way I have my whole career, and leave every team better than I found it.</p>
           </div>
         </div>
       </div>
